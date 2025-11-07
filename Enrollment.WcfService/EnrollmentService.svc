@@ -1,0 +1,1 @@
+<%@ ServiceHost Language="C#" Debug="true" Service="Enrollment.WcfService.EnrollmentService" CodeBehind="EnrollmentService.svc.cs" %>

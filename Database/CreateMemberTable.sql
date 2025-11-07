@@ -1,0 +1,9 @@
+CREATE TABLE dbo.Enrollment
+(
+    EnrollmentId INT IDENTITY(1,1) PRIMARY KEY,
+    FirstName NVARCHAR(50) NOT NULL,
+    LastName  NVARCHAR(50) NOT NULL,
+    DOB       DATE NOT NULL,
+    State     NVARCHAR(2) NOT NULL,
+    CreatedUtc DATETIME2 NOT NULL DEFAULT (SYSUTCDATETIME())
+);

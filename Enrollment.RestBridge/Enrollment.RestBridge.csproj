@@ -1,0 +1,27 @@
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <UseIISExpress>true</UseIISExpress>
+    <AssemblyName>Enrollment.RestBridge</AssemblyName>
+    <RootNamespace>Enrollment.RestBridge</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Http" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Runtime.Serialization" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Enrollment.Contracts\Enrollment.Contracts.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Web.config" />
+    <Compile Include="Global.asax.cs" />
+    <Compile Include="Controllers\EnrollmentsController.cs" />
+    <Content Include="Global.asax" />
+  </ItemGroup>
+</Project>

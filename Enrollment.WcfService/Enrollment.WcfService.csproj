@@ -1,0 +1,29 @@
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v16.0\WebApplications\Microsoft.WebApplication.targets" Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v16.0\WebApplications\Microsoft.WebApplication.targets')" />
+  <PropertyGroup>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <UseIISExpress>true</UseIISExpress>
+    <AssemblyName>Enrollment.WcfService</AssemblyName>
+    <RootNamespace>Enrollment.WcfService</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Enrollment.Contracts\Enrollment.Contracts.csproj" />
+    <ProjectReference Include="..\Enrollment.Data\Enrollment.Data.csproj" />
+    <ProjectReference Include="..\Enrollment.BusinessRules\Enrollment.BusinessRules.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="EnrollmentService.svc" />
+    <Compile Include="EnrollmentService.svc.cs" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+</Project>

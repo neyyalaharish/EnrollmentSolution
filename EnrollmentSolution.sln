@@ -1,0 +1,49 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enrollment.Contracts", "Enrollment.Contracts\Enrollment.Contracts.csproj", "{7C011E90-F3E3-45CC-AD82-306428061F8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enrollment.BusinessRules", "Enrollment.BusinessRules\Enrollment.BusinessRules.csproj", "{F8570D7E-2ED6-4635-8B81-74CB680FE8EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enrollment.Data", "Enrollment.Data\Enrollment.Data.csproj", "{5F1F2D19-1068-4AFE-A4EE-A5A6462F7A8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enrollment.WcfService", "Enrollment.WcfService\Enrollment.WcfService.csproj", "{0901A704-735C-448E-8C68-8989CDE1DD6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enrollment.RestBridge", "Enrollment.RestBridge\Enrollment.RestBridge.csproj", "{18742098-0120-45B4-A8DB-D4F1537BCBDA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C011E90-F3E3-45CC-AD82-306428061F8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C011E90-F3E3-45CC-AD82-306428061F8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C011E90-F3E3-45CC-AD82-306428061F8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C011E90-F3E3-45CC-AD82-306428061F8C}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{F8570D7E-2ED6-4635-8B81-74CB680FE8EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8570D7E-2ED6-4635-8B81-74CB680FE8EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8570D7E-2ED6-4635-8B81-74CB680FE8EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8570D7E-2ED6-4635-8B81-74CB680FE8EC}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{5F1F2D19-1068-4AFE-A4EE-A5A6462F7A8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F1F2D19-1068-4AFE-A4EE-A5A6462F7A8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F1F2D19-1068-4AFE-A4EE-A5A6462F7A8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F1F2D19-1068-4AFE-A4EE-A5A6462F7A8C}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{0901A704-735C-448E-8C68-8989CDE1DD6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0901A704-735C-448E-8C68-8989CDE1DD6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0901A704-735C-448E-8C68-8989CDE1DD6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0901A704-735C-448E-8C68-8989CDE1DD6D}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{18742098-0120-45B4-A8DB-D4F1537BCBDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18742098-0120-45B4-A8DB-D4F1537BCBDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18742098-0120-45B4-A8DB-D4F1537BCBDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18742098-0120-45B4-A8DB-D4F1537BCBDA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

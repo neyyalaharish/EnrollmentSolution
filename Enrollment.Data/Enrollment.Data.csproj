@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>Enrollment.Data</AssemblyName>
+    <RootNamespace>Enrollment.Data</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Enrollment.Contracts\Enrollment.Contracts.csproj" />
+  </ItemGroup>
+</Project>
