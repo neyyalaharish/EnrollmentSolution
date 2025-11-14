@@ -18,13 +18,15 @@ Small reference app that mirrors a legacy stack:
 - `Enrollment.UI` – Angular 14 app
 
 ## Database
-Run scripts in `/Database` on SQL Server:
+Run scripts in `/Database` on SQL Server (in any order after table):
 
 ```sql
 Database/CreateMemberTable.sql
 Database/usp_AddEnrollment.sql
 Database/usp_GetEnrollmentById.sql
-```
+Database/usp_GetAllEnrollments.sql
+Database/usp_UpdateEnrollment.sql
+Database/usp_DeleteEnrollment.sql
 
 Update connection string in `Enrollment.WcfService/Web.config` -> `EnrollmentDb`.
 

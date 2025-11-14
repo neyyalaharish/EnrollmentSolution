@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.ServiceModel;
 
 namespace Enrollment.Contracts
@@ -10,5 +11,14 @@ namespace Enrollment.Contracts
 
         [OperationContract]
         EnrollmentResponse GetEnrollment(int id);
+
+        [OperationContract]
+        List<EnrollmentRecord> GetAllEnrollments();
+
+        [OperationContract]
+        EnrollmentResponse UpdateEnrollment(int id, EnrollmentRequest request);
+
+        [OperationContract]
+        EnrollmentResponse DeleteEnrollment(int id);
     }
 }
